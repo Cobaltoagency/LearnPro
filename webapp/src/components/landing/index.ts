@@ -1,0 +1,12 @@
+export { Navbar } from "./Navbar";
+export { Hero } from "./Hero";
+export { HowItWorks } from "./HowItWorks";
+export { FeaturedCourses } from "./FeaturedCourses";
+export { InteractivityShowcase } from "./InteractivityShowcase";
+export { ProgressMotivation } from "./ProgressMotivation";
+export { ForWho } from "./ForWho";
+export { Testimonials } from "./Testimonials";
+export { Pricing } from "./Pricing";
+export { FAQ } from "./FAQ";
+export { FinalCTA } from "./FinalCTA";
+export { Footer } from "./Footer";
